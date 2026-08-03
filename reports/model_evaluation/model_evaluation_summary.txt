@@ -1,0 +1,25 @@
+
+FINAL MODEL EVALUATION - Random Forest (GOOSE Attack Classification)
+=======================================================================
+
+Test Accuracy: 0.8364
+Log Loss: 0.8097
+
+Classification Report:
+                   precision    recall  f1-score   support
+
+       masquerade       0.89      0.84      0.86      6460
+message_injection       0.83      0.68      0.75      8451
+        poisoning       0.81      0.97      0.88      5100
+           replay       0.83      0.89      0.86     10217
+
+         accuracy                           0.84     30228
+        macro avg       0.84      0.85      0.84     30228
+     weighted avg       0.84      0.84      0.83     30228
+
+
+Confusion Matrix:
+[[5409  460   27  564]
+ [ 317 5759 1130 1245]
+ [  62    1 4971   66]
+ [ 289  757   27 9144]]

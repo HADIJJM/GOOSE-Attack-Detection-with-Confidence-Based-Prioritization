@@ -1,0 +1,13 @@
+frame.time_delta,frame.len,goose.timeAllowedtoLive,goose.t,goose.stNum,goose.sqNum,goose.numDatSetEntries,st_dif,sq_dif,goose_compr_dif,timestamp_dif,frame_leght_dif,eth.src_00:30:a7:29:1f:5a,eth.src_00:50:c2:4f:9d:cd,goose.appid_0x00001010,goose.appid_0x00001011,goose.appid_0x00001012,goose.appid_0x00001013,goose.appid_0x00001014,goose.appid_0x00001015
+0.0,144,4000.0,295249.8888369948,7.0,15.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,False,False,False,True,False,False
+6.9e-05,144,4000.0,1122790.4042000026,17.0,40.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,False,False,False,True,False,False
+0.0,140,2000.0,842974.7999899983,65.0,122.0,1.0,0.0,1.0,0.0,0.0,0.0,1,0,False,False,False,False,False,True
+8.2e-05,175,128.0,1088419.5414779931,69.0,4.0,1.0,0.0,1.0,1.0,0.0,1.0,0,1,False,True,False,False,False,False
+0.000142,141,2000.0,40920.39996300638,1.0,7674.0,1.0,0.0,1.0,0.0,0.0,0.0,1,0,False,False,False,False,False,True
+0.0,167,4000.0,217495.228588,113.0,9.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,True,False,False,False,False,False
+0.000196,168,4000.0,33147.351144999266,102.0,683.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,True,False,False,False,False,False
+0.0,168,4000.0,33147.351144999266,102.0,655.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,True,False,False,False,False,False
+0.0,168,4000.0,164.99996100366116,41.0,756.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,True,False,False,False,False,False
+8.5e-05,168,128.0,454461.7789980024,161.0,4.0,1.0,0.0,1.0,1.0,0.0,1.0,0,1,True,False,False,False,False,False
+7.9e-05,144,4000.0,958517.2053570002,23.0,60.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,False,False,False,True,False,False
+0.000102,168,512.0,970220.5790279956,195.0,6.0,1.0,0.0,1.0,0.0,0.0,0.0,0,1,True,False,False,False,False,False
