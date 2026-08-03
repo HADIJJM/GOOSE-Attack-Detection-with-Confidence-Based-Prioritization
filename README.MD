@@ -151,6 +151,5 @@ and batch prediction via CSV upload with a confidence-based priority label for e
   operational deployment.
 
 ## Citation
-
-Dataset by Johnatan Alves de Oliveira, Military Institute of Engineering (IME),
-Brazil. Please cite the original dataset repository if used in academic work.
+Dataset: Provided by Johnatan Alves de Oliveira, Military Institute of Engineering (IME), Brazil.
+Link: [Kaggle - Network Traffic Dataset IEC 61850 Cyber Attacks](https://www.kaggle.com/datasets/johnatandeoliveira/network-traffic-dataset-iec-61850-cyber-attacks)
